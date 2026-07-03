@@ -28,9 +28,9 @@ export default function Footer() {
 
         <div className="footer-container">
           <p className="footer-quick-link">Quick Links</p>
-          <a href="#home">Events</a>
-          <a href="#services">Event Structure</a>
-          <a href="#portfolio">Partnerships</a>
+          <a href="#top">Events</a>
+          <a href="#time-line">Event Structure</a>
+          <a href="#partnerships">Partnerships</a>
           <a href="#contact">Contact Us</a>
         </div>
 
@@ -56,10 +56,10 @@ export default function Footer() {
             >
               <i className="fa-brands fa-facebook social_link"></i>
             </a>
-            <a href="#home" aria-label="LinkedIn">
+            <a href="#top" aria-label="LinkedIn">
               <i className="fa-brands fa-linkedin social_link"></i>
             </a>
-            <a href="#home" aria-label="Instagram">
+            <a href="#top" aria-label="Instagram">
               <i className="fa-brands fa-instagram social_link"></i>
             </a>
           </div>

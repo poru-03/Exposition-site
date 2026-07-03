@@ -1,6 +1,4 @@
 import React, { useState } from "react";
-import Navbar from "./components/Navbar";
-
 import Timeline from "./components/Timeline";
 import KeynoteSpeakers from "./components/KeynoteSpeakers";
 import InterviewHighlights from "./components/InterviewHighlights";
@@ -12,6 +10,8 @@ import MarketingHero from "./components/MarketingHero";
 import DeckGallery from "./components/DeckGallery";
 import ContactModal from "./components/ContactModal";
 import Footer from "./components/Footer";
+import ExpositionHero from "./components/ExpositionHero";
+import ExpositionNav from "./components/ExpositionNav";
 import { BackgroundPaths } from "./components/ui/background-paths";
 
 export default function App() {
@@ -25,10 +25,11 @@ export default function App() {
       {/* Background layer stays completely fixed behind the UI flow */}
       <BackgroundPaths />
 
-      {/* Home Hero Screen Layout Section */}
-      <section className="homePage" id="home">
+      <ExpositionNav />
+      <ExpositionHero />
+
+      <section className="homePage expo-secondary-hero" id="home">
         <MarketingHero />
-        <Navbar />
       </section>
 
       {/* Main Feature Sections Grid Flow */}

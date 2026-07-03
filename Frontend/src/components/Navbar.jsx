@@ -64,10 +64,10 @@ export default function Navbar() {
         <a className="navLink" href="#home" onClick={() => setIsMenuOpen(false)}>Home</a>
         <a className="navLink" href="#time-line" onClick={() => setIsMenuOpen(false)}>Event Structure</a>
         <a className="navLink" href="#cylinder" onClick={() => setIsMenuOpen(false)}>Highlights</a>
-        <a className="navLink" href="#key-note" onClick={() => setIsMenuOpen(false)}>Community voices</a>
-        <a className="navLink" href="#partner-card" onClick={() => setIsMenuOpen(false)}>partnerships</a>
+        <a className="navLink" href="#community-voices" onClick={() => setIsMenuOpen(false)}>Community voices</a>
+        <a className="navLink" href="#partnerships" onClick={() => setIsMenuOpen(false)}>Partnerships</a>
         <a className="navLink" href="#Oc-Team" onClick={() => setIsMenuOpen(false)}>Our Team</a>
-        <a className="navLink" href="#contact" onClick={() => setIsMenuOpen(false)}>Contact us</a>
+        <a className="navLink" href="#contact" onClick={() => setIsMenuOpen(false)}>Contact Us</a>
       </div>
     </nav>
   );

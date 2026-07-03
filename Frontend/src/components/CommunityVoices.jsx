@@ -31,7 +31,7 @@ export default function CommunityVoices() {
       : "UX";
     return `https://ui-avatars.com/api/?name=${encodeURIComponent(
       initials
-    )}&background=192230&color=eaa11b&bold=true`;
+    )}&background=1a1a1a&color=b08b5d&bold=true`;
   };
 
   const getImgSrc = (item, key) => {
@@ -65,7 +65,11 @@ export default function CommunityVoices() {
   const activeSpeaker = voicesData[currentIndex];
 
   return (
-    <section ref={sectionRef} className="section-allKeynoteSpeaker community-voices animate-on-scroll fade-up">
+    <section
+      ref={sectionRef}
+      className="section-allKeynoteSpeaker community-voices animate-on-scroll fade-up"
+      id="community-voices"
+    >
       <div className="community-voices">
         <h1 className="community-voices-header">Community Voices</h1>
         <p className="section-subtitle">Our Success Stories</p>
@@ -102,7 +106,7 @@ export default function CommunityVoices() {
                 onClick={prevSlide}
                 aria-label="Previous slide"
               >
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
                   <polyline points="15 18 9 12 15 6"></polyline>
                 </svg>
               </button>
@@ -123,7 +127,7 @@ export default function CommunityVoices() {
                 onClick={nextSlide}
                 aria-label="Next slide"
               >
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
                   <polyline points="9 18 15 12 9 6"></polyline>
                 </svg>
               </button>

@@ -19,7 +19,7 @@ function PartnerCard({ partner }) {
   };
 
   return (
-    <div className="partner-card" data-tier={partner.tier} id="partner-card">
+    <div className="partner-card" data-tier={partner.tier}>
       <div className="partner-card-header">
         <span className="partner-tier-badge">{partner.tier} Partner</span>
         <span className="partner-tier-icon">{getTierIcon(partner.tier)}</span>
@@ -65,7 +65,7 @@ export default function Partners() {
   const lowerItems = [...lowerData, ...lowerData];
 
   return (
-    <section>
+    <section id="partnerships">
       <h1 className="section-title partners-title">Official partners</h1>
       <section ref={sectionRef} className="partners-section animate-on-scroll fade-up">
         <div className="partners-section-header">

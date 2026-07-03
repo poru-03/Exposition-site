@@ -21,10 +21,13 @@ export default function WantToBeFeaturied({ onOpenModal, type = "featured" }) {
           <button className="contactTeam-btn" onClick={onOpenModal}>
             <i className="fa-solid fa-envelope"></i> Contact Partnership Team
           </button>
-          <a href="partnership-guide.pdf" target="_blank" rel="noopener noreferrer">
-            <button className="downloadGuide-btn">
-              <i className="fa-solid fa-envelope"></i> Download Partnership Guide
-            </button>
+          <a
+            className="downloadGuide-btn"
+            href="partnership-guide.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i className="fa-solid fa-envelope"></i> Download Partnership Guide
           </a>
         </div>
       </section>
